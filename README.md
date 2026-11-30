@@ -17,6 +17,7 @@ Senior AI Engineer at Sparrow RMS, focused on making LLM agents faster, cheaper,
 
 | Project | What it is |
 |---|---|
+| [Digital-twin-audience](https://github.com/souravsubudhi36/Digital-twin-audience) | Hybrid digital twins that predict whether a specific person buys a product at a given price, combining LLM twins (Claude) with statistical models (gradient boosting, hierarchical Bayes in PyMC) on 2,058 real survey respondents. Finding: statistics beats an LLM-only twin (75.6% vs 72.2%), and the LLM helps most by describing new products rather than imitating people. Leakage-tested, with bootstrap confidence intervals. |
 | [tennis-tracker](https://github.com/souravsubudhi36/tennis-tracker) | Strava for tennis: an Apple Watch + iPhone app that counts forehands, backhands and serves from wrist motion. Records the accelerometer at 800 Hz through HealthKit workouts and syncs sessions to the phone. Swift, HealthKit, CoreMotion, Python tooling. |
 | [harness-engineering-plugin](https://github.com/souravsubudhi36/harness-engineering-plugin) | Claude Code plugin (also works in Codex, Cursor and Gemini CLI) that makes a repo agent-ready: entry docs, feature lists, a completion gate that runs real checks, and progress and decision logs that carry context across sessions. |
 | [vite-plugin-react-ai-bridge](https://github.com/souravsubudhi36/vite-plugin-react-ai-bridge) | Click a React element in the browser, type a prompt, and your AI CLI edits the exact source file and line. A Babel pass injects source locations so the agent gets only element-level context, using about 70% fewer tokens. |
@@ -28,7 +29,8 @@ Also: [RL-fitness](https://github.com/souravsubudhi36/RL-fitness) (a Gymnasium e
 
 ## Stack
 
-**AI:** LangGraph, LangChain, DSPy, Vercel AI SDK, vLLM, Transformers, Ollama, MCP, AG-UI<br>
+**AI:** LangGraph, LangChain, DSPy, Vercel AI SDK, vLLM, Transformers, Ollama, MCP, AG-UI, Anthropic API<br>
+**ML:** scikit-learn, PyMC, pandas<br>
 **Backend:** Python, FastAPI, Flask, Node.js, PostgreSQL, C#/ASP.NET<br>
 **Frontend:** React, TypeScript, Vite<br>
 **Mobile:** Swift, SwiftUI, watchOS, HealthKit<br>
