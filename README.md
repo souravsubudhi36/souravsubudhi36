@@ -10,10 +10,10 @@ Integrated M.Sc. in Applied Mathematics, IIT Roorkee (2022). ICPC Asia Amritapur
 
 - **Agents on DSPy:** rebuilt our agents as composable DSPy modules and Signatures, with GEPA optimizing prompts instead of hand-tuning them.
 - **Code execution instead of tool definitions:** replaced 150+ static API tool definitions with sandboxed code execution, so the agent calls APIs directly and returns only what it needs. This cut token usage by 80–85%.
-- **Self-hosted inference:** open-source LLMs on vLLM at 120 ms TTFT and 18 ms inter-token latency with 50 concurrent requests.
+- **Internal context layer:** an index over our codebase and docs that engineers use to spin up new agents and get up to speed in unfamiliar code.
 - **Predictive maintenance:** real-time vibration analysis pipeline using FFT features from machine sensors.
 - **Multi-agent co-pilot:** LangGraph-orchestrated SaaS co-pilot, streaming tool execution to the frontend over AG-UI and SSE.
-- **Internal context layer:** an index over our codebase and docs that engineers use to spin up new agents and get up to speed in unfamiliar code.
+
 
 ## Selected work
 
