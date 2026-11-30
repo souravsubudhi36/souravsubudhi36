@@ -1,8 +1,6 @@
 # Sourav Kumar Subudhi
 
-Senior AI Engineer at **Sparrow RMS**, building production LLM systems for industrial SaaS used by Fortune 500 clients. I joined in 2022 as a full-stack engineer and moved to the AI side. Today I own agent orchestration, model serving and the tooling that makes agents cheaper and more reliable. Most of my recent work is about context: giving agents exactly what they need and nothing more.
-
-Integrated M.Sc. in Applied Mathematics, IIT Roorkee (2022). ICPC Asia Amritapuri 2020: rank 285 of ~10k.
+Senior AI Engineer at Sparrow RMS, focused on making LLM agents faster, cheaper, and sharper with the right context (joined in 2022 on the full-stack side). Applied math grad from IIT Roorkee ('22) and ICPC Asia Amritapuri 2020 finalist/top-ranker (285/~10k). When I'm off the clock, you'll usually find me following or playing tennis and football.
 
 [Email](mailto:souravsubudhi36@gmail.com)
 
